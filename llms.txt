@@ -1,0 +1,5 @@
+# Dotpoly
+
+Dotpoly is Cartheur's experimental and source-facing layer in manufacturing and realization, publishing technical experiments and implementation material.
+
+Constellation context: https://cartheur.com/pages/constellation/
